@@ -1,0 +1,22 @@
+{
+  "name": "webcrawler-pro",
+  "owner": {
+    "name": "WebCrawler Pro",
+    "email": "hello@webcrawler.pro",
+    "url": "https://webcrawler.pro/"
+  },
+  "metadata": {
+    "description": "Official WebCrawler Pro plugins: turn real crawl data into SEO, AEO and GEO fixes inside your AI assistant.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "webcrawler-pro",
+      "source": "./plugins/webcrawler-pro",
+      "description": "Read a WebCrawler Pro scan (share link, scan ID or export) and get a prioritized SEO, AEO and GEO fix plan, llms.txt draft and developer tickets.",
+      "version": "1.0.0",
+      "category": "marketing",
+      "homepage": "https://webcrawler.pro/ai-plugins/"
+    }
+  ]
+}

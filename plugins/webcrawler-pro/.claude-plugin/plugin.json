@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "webcrawler-pro",
+  "displayName": "WebCrawler Pro",
+  "version": "1.0.0",
+  "description": "SEO, AEO and GEO audits from real crawl data. Paste a WebCrawler Pro share link, scan ID, or CSV/JSON export and get the issues that matter, a ranked fix plan with developer tickets, AI-answer (AEO) and AI-citation (GEO) readiness, and a ready-to-publish llms.txt.",
+  "author": {
+    "name": "WebCrawler Pro",
+    "email": "hello@webcrawler.pro",
+    "url": "https://webcrawler.pro/"
+  },
+  "homepage": "https://webcrawler.pro/ai-plugins/",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "aeo",
+    "geo",
+    "site-audit",
+    "technical-seo",
+    "crawler",
+    "llms-txt",
+    "structured-data",
+    "ai-search",
+    "webcrawler-pro"
+  ],
+  "skills": "./skills"
+}
