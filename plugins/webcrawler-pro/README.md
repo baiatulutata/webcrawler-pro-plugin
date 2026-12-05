@@ -25,8 +25,7 @@ Most SEO skills work from whatever you paste. This one reads the actual crawl: e
 ### Claude Code
 
 ```bash
-# from the unzipped download (or a git clone of this repo)
-/plugin marketplace add ./webcrawler-plugin
+/plugin marketplace add baiatulutata/webcrawler-pro-plugin
 /plugin install webcrawler-pro@webcrawler-pro
 ```
 

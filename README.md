@@ -3,7 +3,7 @@
 Official plugins for [WebCrawler Pro](https://webcrawler.pro/). See [plugins/webcrawler-pro/README.md](plugins/webcrawler-pro/README.md) for what's inside and how to install.
 
 ```bash
-/plugin marketplace add ./webcrawler-plugin
+/plugin marketplace add baiatulutata/webcrawler-pro-plugin
 /plugin install webcrawler-pro@webcrawler-pro
 ```
 
