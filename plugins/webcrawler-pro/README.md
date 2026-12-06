@@ -39,7 +39,7 @@ Copy the same folders into `~/.codex/skills/`.
 
 ### Claude (web and desktop)
 
-Settings → Capabilities → Skills → Upload skill. Upload each folder from `skills/` as a zip (start with `webcrawler`).
+Settings → Capabilities → Plugins → Upload, and choose the plugin zip from https://webcrawler.pro/ai-plugins/ (`webcrawler-plugin.zip`). That archive has `.claude-plugin/plugin.json` one folder down, which is what Claude checks. The GitHub repository is a marketplace (for Claude Code) and will fail that check.
 
 ## Requirements
 
